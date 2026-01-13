@@ -59,3 +59,5 @@ piecewise_linear2_hinv = function(grid, knot_locations = c(0.25, 0.3, 0.75, 0.9)
 	
 	return(c(h_inv1, h_inv2, h_inv3))
 }
+
+utils::globalVariables("id")
